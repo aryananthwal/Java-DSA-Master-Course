@@ -1,0 +1,16 @@
+// Program 2 - Logical Operators
+// Print: 
+// 	true
+// if:
+// 	18 <= age <= 60
+import java.util.Scanner;
+public class P2_Logical_Operators {
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.print("Enter Age: ");
+		int age = sc.nextInt();
+		
+		System.out.println(age >= 18 && age <= 60);
+	}
+}
