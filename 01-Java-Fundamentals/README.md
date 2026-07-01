@@ -124,6 +124,8 @@ Day08
 
 Mini-Project
 
+Challenge - Project
+
 Resources
 ```
 
