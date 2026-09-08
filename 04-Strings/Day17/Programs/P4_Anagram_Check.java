@@ -1,0 +1,15 @@
+import java.util.Arrays;
+// Program 4 - Check Anagram
+import java.util.Scanner;
+public class P4_Anagram_Check {
+	public static void main(String args[]) {
+		Scanner sc = new Scanner(System.in);
+		String s1 = sc.nextLine();
+		String s2 = sc.nextLine();
+		char arr1[] = s1.toCharArray();
+		char arr2[] = s2.toCharArray();
+		Arrays.sort(arr1);
+		Arrays.sort(arr2);
+		System.out.println("Anagram = " + Arrays.equals(arr1, arr2));
+	}
+}
